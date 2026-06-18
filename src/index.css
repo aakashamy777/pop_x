@@ -20,6 +20,7 @@ body {
 .card {
   background-color: white;
   width: 390px;
+  max-width: 100%;
   min-height: 100vh;
   padding: 40px 24px;
   display: flex;
