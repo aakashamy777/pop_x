@@ -63,6 +63,10 @@
   border-color: #6c3ce1;
 }
 
+.input-field::placeholder {
+  color: #aaa;
+}
+
 .radio-group {
   margin-top: 24px;
   display: flex;

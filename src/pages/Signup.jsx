@@ -23,7 +23,7 @@ export default function Signup() {
                 <input 
                   type="text" 
                   className="input-field" 
-                  defaultValue="Marry Doe" 
+                  placeholder="Enter your full name" 
                 />
               </div>
               
@@ -32,7 +32,7 @@ export default function Signup() {
                 <input 
                   type="tel" 
                   className="input-field" 
-                  defaultValue="Marry Doe" 
+                  placeholder="Enter phone number" 
                 />
               </div>
               
@@ -41,7 +41,7 @@ export default function Signup() {
                 <input 
                   type="email" 
                   className="input-field" 
-                  defaultValue="Marry Doe" 
+                  placeholder="Enter email address" 
                 />
               </div>
               
@@ -50,7 +50,7 @@ export default function Signup() {
                 <input 
                   type="password" 
                   className="input-field" 
-                  defaultValue="Marry Doe" 
+                  placeholder="Enter password" 
                 />
               </div>
               
@@ -59,7 +59,7 @@ export default function Signup() {
                 <input 
                   type="text" 
                   className="input-field" 
-                  defaultValue="Marry Doe" 
+                  placeholder="Enter company name" 
                 />
               </div>
             </div>
