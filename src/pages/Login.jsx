@@ -32,7 +32,11 @@ export default function Login() {
     setErrors(newErrors);
 
     if (valid) {
-      navigate('/profile', { state: { name: 'Marry Doe', email: email } });
+      const derivedName = email.split('@')[0]
+        .replace(/[^a-zA-Z0-9 ]/g, ' ')
+        .replace(/\b\w/g, c => c.toUpperCase())
+        .trim() || 'User';
+      navigate('/profile', { state: { name: derivedName, email: email } });
     }
   };
 
