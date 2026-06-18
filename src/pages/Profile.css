@@ -1,0 +1,76 @@
+.card.profile-card {
+  justify-content: flex-start;
+  background-color: #f7f8fa;
+}
+
+.profile-heading {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a1a2e;
+  padding: 32px 24px 16px 24px;
+  margin: -40px -24px 0 -24px;
+  border-bottom: 1px solid #eee;
+  background-color: white;
+}
+
+.user-info-row {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.avatar-wrapper {
+  position: relative;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar-edit-icon {
+  position: absolute;
+  bottom: 0;
+  right: -2px;
+  width: 20px;
+  height: 20px;
+  background-color: #6c3ce1;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.user-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.user-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.user-email {
+  font-size: 13px;
+  color: #888;
+  margin-top: 2px;
+}
+
+.profile-description {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.6;
+  margin-top: 20px;
+  padding-bottom: 24px;
+}
+
+.profile-divider {
+  border-bottom: 1px dashed #ddd;
+  margin: 0 -24px;
+}
