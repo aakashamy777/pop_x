@@ -32,7 +32,7 @@ export default function Login() {
     setErrors(newErrors);
 
     if (valid) {
-      navigate('/profile');
+      navigate('/profile', { state: { name: 'Marry Doe', email: email } });
     }
   };
 
