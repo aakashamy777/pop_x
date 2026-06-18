@@ -1,0 +1,52 @@
+.landing-content {
+  display: flex;
+  flex-direction: column;
+  /* Push content to bottom to match the design */
+  margin-top: auto; 
+  margin-bottom: 20px;
+}
+
+.landing-heading {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.landing-subtitle {
+  font-size: 14px;
+  color: #888;
+  margin-top: 8px;
+  line-height: 1.5;
+}
+
+.landing-buttons {
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.btn {
+  width: 100%;
+  border-radius: 8px;
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.btn:active {
+  opacity: 0.8;
+}
+
+.btn-primary {
+  background-color: #6c3ce1;
+  color: white;
+}
+
+.btn-secondary {
+  background-color: #d9d0f5;
+  color: #1a1a2e;
+}
