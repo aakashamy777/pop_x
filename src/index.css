@@ -27,3 +27,30 @@ body {
   flex-direction: column;
   justify-content: center;
 }
+
+input:focus {
+  outline: none;
+  border-color: #6c3ce1;
+  box-shadow: 0 0 0 3px rgba(108, 60, 225, 0.1);
+}
+
+.fade-in {
+  animation: fadeIn 0.2s ease-in forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.password-toggle {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #6c3ce1;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  user-select: none;
+}

@@ -6,7 +6,7 @@ export default function Landing() {
   const navigate = useNavigate();
 
   return (
-    <div className="page-wrapper">
+    <div className="page-wrapper fade-in">
       <div className="card">
         <div className="landing-content">
           <h1 className="landing-heading">Welcome to PopX</h1>

@@ -1,9 +1,10 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import './Signup.css';
 
 export default function Signup() {
   const navigate = useNavigate();
+  const [showPassword, setShowPassword] = useState(false);
 
   const handleSignup = (e) => {
     e.preventDefault();
@@ -11,12 +12,12 @@ export default function Signup() {
   };
 
   return (
-    <div className="page-wrapper">
+    <div className="page-wrapper fade-in">
       <div className="card signup-card">
         <div className="signup-content">
           <h1 className="signup-heading">Create your<br />PopX account</h1>
           
-          <form className="signup-form" onSubmit={handleSignup}>
+          <form className="signup-form" onSubmit={handleSignup} noValidate>
             <div className="signup-form-fields">
               <div className="input-group">
                 <label className="input-label">Full Name<span className="asterisk">*</span></label>
@@ -48,10 +49,13 @@ export default function Signup() {
               <div className="input-group">
                 <label className="input-label">Password<span className="asterisk">*</span></label>
                 <input 
-                  type="password" 
+                  type={showPassword ? 'text' : 'password'} 
                   className="input-field" 
                   placeholder="Enter password" 
                 />
+                <div className="password-toggle" onClick={() => setShowPassword(!showPassword)}>
+                  {showPassword ? 'Hide' : 'Show'}
+                </div>
               </div>
               
               <div className="input-group">

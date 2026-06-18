@@ -70,9 +70,19 @@
   background-color: #b0b0b0;
   color: white;
   margin-top: 8px;
-  transition: opacity 0.2s ease;
+  transition: background-color 0.2s ease, opacity 0.2s ease;
+}
+
+.btn-login.active {
+  background-color: #6c3ce1;
 }
 
 .btn-login:active {
   opacity: 0.8;
+}
+
+.error-text {
+  color: #e53935;
+  font-size: 12px;
+  margin-top: 4px;
 }

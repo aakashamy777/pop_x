@@ -3,7 +3,7 @@ import './Profile.css';
 
 export default function Profile() {
   return (
-    <div className="page-wrapper">
+    <div className="page-wrapper fade-in">
       <div className="card profile-card">
         <h2 className="profile-heading">Account Settings</h2>
         
